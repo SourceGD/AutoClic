@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Autocliqueur : affiche un rond rouge à placer sur la zone à cliquer et un bouton pour lancer ou arrêter les clics automatiques.</string>
+</resources>
